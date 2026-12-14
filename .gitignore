@@ -5,3 +5,4 @@ micam-ref/
 *.so
 __pycache__/
 *.log
+micam-decompiled/
