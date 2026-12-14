@@ -1,0 +1,7 @@
+# Proprietary baseline is fetched locally, never committed.
+micam-ref/
+*.apk
+*.dex
+*.so
+__pycache__/
+*.log

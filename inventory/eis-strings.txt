@@ -1,0 +1,59 @@
+ CONTROL_VIDEO_STABILIZATION_MODE
+%updateOIS call setEnableOIS with true
+)LENS_INFO_AVAILABLE_OPTICAL_STABILIZATION
+)updateVideoStabilization EIS enable: true
+.xiaomi.capabilities.videoStabilization.quality
+/Use main camera when SuperEISProValue is normal
+0videoStabilization: EIS isEISPreviewSupported = 
+2com.xiaomi.capabilities.videoStabilization.quality
+4xiaomi.capabilities.videoStabilization.VHdrSupported
+5xiaomi.capabilities.videoStabilization.60fpsSupported
+6xiaomi.capabilities.videoStabilization.endOfStreamType
+7xiaomi.capabilities.videoStabilization.previewSupported
+:com.xiaomi.capabilities.videoStabilization.endOfStreamType
+:xiaomi.capabilities.videoStabilization.1080p60fpsSupported
+:xiaomi.capabilities.videoStabilization.dynamicFpsSupported
+;com.xiaomi.capabilities.videoStabilization.previewSupported
+<xiaomi.capabilities.videoStabilization.30fpsDynamicSupported
+<xiaomi.capabilities.videoStabilization.60fpsDynamicSupported
+>Lcom/android/camera/data/data/runing/ComponentRunningSuperEIS;
+@videoStabilization: disabled EIS and OIS when AutoZoom is opened
+ComponentRunningSuperEIS.java
+DATA_RUNNING_SUPER_EIS
+EIS_VALUE_NORMAL
+EIS_VALUE_OFF
+EIS_VALUE_PRO
+KEY_SUPER_EIS
+LENS_OPTICAL_STABILIZATION_MODE
+PARAM_SUPER_EIS
+SUPER_EIS
+SUPER_EIS_PRO
+TIP_SUPER_EIS
+TIP_SUPER_EIS_PRO
+VALUE_SUPER_EIS_PRO
+YvideoStabilization: disabled EIS and OIS when HDR10+ and HDR are opened at the same time.
+configSuperEIS
+configSuperEIS: 
+configSuperEISPro
+configSuperEISPro: 
+getComponentRunningSuperEIS
+getSuperEISProValue
+isEISEnabled
+isEISPreviewSupported
+isEISPreviewSupported: 
+isSuperEISEnabled
+ismIsSuperEISEnable
+mComponentRunningSuperEIS
+mIsSuperEISEnable
+mIsSuperEISEnabled
+mVideoStabilizationCropped
+reCheckSuperEIS
+reCheckSuperEISPro
+setEnableOIS
+setEnableOIS 
+setSuperEISEnabled
+setVideoStabilizationCropped
+trackSuperEISChanged
+updateVideoStabilization
+videoStabilization: EIS
+videoStabilization: OIS
