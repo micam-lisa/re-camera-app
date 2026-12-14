@@ -87,9 +87,13 @@ it is shown as unavailable. No OIS support is fabricated anywhere in
 3. **Evidence:** `scripts/capture-logcat.sh` in `camera-ui` collects
    `dumpsys media.camera` + `logcat -s EisEngine CameraCore` on-device.
 
-## 4. Verification status (honest)
+## 4. Verification status
 
-No `lisa` handset was attached during RE. Every "stock sets X" claim above is
-dex-evidence; every "our app engages Y on `lisa`" claim is gated on the
-runtime probe and must be confirmed with the logcat script on real hardware
-before the docs repo switches the status from *implemented* to *verified*.
+**Verified on device 2026-12-14** (`micam-lisa/docs/verification/lisa-2026-12-14/`):
+advertised `availableVideoStabilizationModes=[0 1]` (no PREVIEW=2),
+`availableOpticalStabilization=[0]`, session keys
+`videoStabilizationMode=[ON]` / `opticalStabilizationMode=[OFF]`, vendor caps
+`previewSupported=1`, `1080p60fpsSupported=1`, `60fpsSupported=0`,
+`quality=[5,30,6,30,8,30]` — confirming §1–2 on real `lisa` hardware.
+Negotiator selected `HARDWARE_ON` during an 18.9 s recording. Stock "sets X"
+claims remain dex-evidence from the community A17 MiCam baseline.
