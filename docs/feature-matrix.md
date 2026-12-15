@@ -56,6 +56,11 @@ gracefully.
 | 39 | Beauty mode | `SESSION_OPERATION_MODE_VIDEO_BEAUTY*`, `libmiuiblursdk.so` | No | App-layer smoothing implemented 2026-12-15: ML Kit face rect + feathered blur blend (`FaceEffects.smoothRegion`, Beauty toggle). | **App-Layer** Beauty SDK is APK-bundled (app-layer native), proprietary — not ported. |
 | 40 | Face-unlock session | `SESSION_OPERATION_MODE_FACE_UNLOCK` | N/A | System/biometric surface, not a camera-app feature. Ignored. | **HAL-Private** |
 
+| 41 | Super Moon (SuperMoonModule) | High digital zoom (HAL zoomRatioRange max 10.0 on lisa) + EIS tracking; stock uses CamX zoom + moon enhancement | Partial | Implemented 2026-12-15: SUPERMOON mode presets zoom to HAL max (10x) at bind; HAL maxDigitalZoom=10 caps below stock 30x marketing zoom (vendor tensor zoom unavailable). | **Public-API** |
+| 42 | Film Dream (FilmDreamModule) | Cinematic soft-glow filter presets (app-side render) | Yes | Implemented 2026-12-15: GLOW filter (blur screen-blend, 35% mix) in ColorFilters/PostProcess. | **App-Layer** |
+| 43 | Time Freeze (TimeFreezeModule) | Burst capture with frozen-moment selection | Partial | Covered by existing timed-burst + night-stack burst machinery (no dedicated freeze-pick UI). Documented equivalence. | **App-Layer** |
+| 44 | Faker (FakerModule) | Purpose not established from available artefacts (decompiled sources are local-only and were cleaned; class inventory only) | Unknown | Not ported. Recorded honestly as unknown rather than guessed. | **HAL-Private** (ambiguous defaults private) |
+
 ### HAL Dependency Class (added 2026-12-14)
 
 - **Public-API** — achievable via public Camera2/CameraX keys (verified on device where marked).
