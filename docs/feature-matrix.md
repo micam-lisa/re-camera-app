@@ -46,7 +46,7 @@ gracefully.
 | 29 | AI video enhanced | `SESSION_OPERATION_MODE_AI_VIDEO_ENHANCED` (forces EIS on) | No | Vendor pipeline. Not ported. | **HAL-Private** |
 | 30 | Auto-zoom (tracking) | `SESSION_OPERATION_MODE_AUTO_ZOOM`; stock disables EIS+OIS while active | No | Face-tracking zoom implemented 2026-12-15 at app layer (ML Kit face size -> zoom ratio, AutoZoom toggle); manual slider remains. Stock behaviour disables EIS+OIS while active — ours keeps EIS negotiated (documented difference). | **HAL-Private** |
 | 31 | Dual video | `SESSION_OPERATION_MODE_DUAL_VIDEO`, `com.xiaomi.duo_video` | No (v1) | Concurrent multi-camera is not reliably exposed via CameraX. Documented limitation. | **HAL-Private** |
-| 32 | Dolly zoom | `SESSION_OPERATION_MODE_DOLLY_ZOOM`, `com.xiaomi.mode_dollyzoom` | Partial (concept) | Implemented 2026-12-15: synchronised zoom ramp during recording (`startRecordingDolly`, Dolly toggle). | **HAL-Private** |
+| 32 | Dolly zoom | `SESSION_OPERATION_MODE_DOLLY_ZOOM`, `com.xiaomi.mode_dollyzoom` | Partial (concept) | Implemented 2026-12-15: synchronised zoom ramp during recording (`startRecordingDolly`, Dolly toggle). Device record pass 2026-12-15 (adb `dolly` toggle, VIDEO landed). | **HAL-Private** |
 | 33 | Clone mode | `SESSION_OPERATION_MODE_CLONE_MODE`, `com.xiaomi.mode_clone_*` | No | Implemented 2026-12-15: two-shot diff clone composite (`CloneComposite`, Clone mode, static camera). | **HAL-Private** |
 | 34 | Vlog / short video / Mi Live | `SESSION_OPERATION_MODE_VV`/`MI_LIVE`, ijkplayer filter stack | No | Editor/filter product surface. Not ported. | **App-Layer** |
 | 35 | Mimoji (AR avatar) | `SESSION_OPERATION_MODE_MIMOJI`, `com.xiaomi.mimoji_module` | No | AR avatar stack. Not ported. | **HAL-Private** `SESSION_OPERATION_MODE_MIMOJI` implicates a HAL session — ambiguous, defaults HAL-Private. |
@@ -58,7 +58,7 @@ gracefully.
 
 | 41 | Super Moon (SuperMoonModule) | High digital zoom (HAL zoomRatioRange max 10.0 on lisa) + EIS tracking; stock uses CamX zoom + moon enhancement | Partial | Implemented 2026-12-15: SUPERMOON mode presets zoom to HAL max (10x) at bind; HAL maxDigitalZoom=10 caps below stock 30x marketing zoom (vendor tensor zoom unavailable). | **Public-API** |
 | 42 | Film Dream (FilmDreamModule) | Cinematic soft-glow filter presets (app-side render) | Yes | Implemented 2026-12-15: GLOW filter (blur screen-blend, 35% mix) in ColorFilters/PostProcess. | **App-Layer** |
-| 43 | Time Freeze (TimeFreezeModule) | Burst capture with frozen-moment selection | Partial | Covered by existing timed-burst + night-stack burst machinery (no dedicated freeze-pick UI). Documented equivalence. | **App-Layer** |
+| 43 | Time Freeze (TimeFreezeModule) | Burst capture with frozen-moment selection | Partial | Implemented 2026-12-15: clip record + freeze-frame extract on second shutter (`toggleFreeze`); device pass same day (FREEZE clip + `_freeze.jpg` landed). Stock editor UI (scrub/adjust) remains documented delta. | **App-Layer** |
 | 44 | Faker (FakerModule) | Purpose not established from available artefacts (decompiled sources are local-only and were cleaned; class inventory only) | Unknown | Not ported. Recorded honestly as unknown rather than guessed. | **HAL-Private** (ambiguous defaults private) |
 
 ### HAL Dependency Class (added 2026-12-14)
