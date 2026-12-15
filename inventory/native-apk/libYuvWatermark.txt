@@ -1,0 +1,21 @@
+== libYuvWatermark (10072 bytes)
+-- nm -D (defined) --
+Java_com_miui_extravideo_watermark_render_YuvTextureJNI_merge
+Java_com_miui_extravideo_watermark_render_YuvTextureJNI_setup
+Java_com_miui_extravideo_watermark_render_YuvTextureJNI_texture
+__bss_end__
+__bss_start
+__bss_start__
+__end__
+_bss_end__
+_edata
+_end
+reuseYuv
+-- ELF LOAD alignment --
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+  LOAD           0x0000000000001d40 0x0000000000011d40 0x0000000000011d40
+-- strings (JNI/Java/filtered) --
+Java_com_miui_extravideo_watermark_render_YuvTextureJNI_merge
+Java_com_miui_extravideo_watermark_render_YuvTextureJNI_setup
+Java_com_miui_extravideo_watermark_render_YuvTextureJNI_texture
+libjnigraphics.so

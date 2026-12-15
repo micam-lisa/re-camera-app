@@ -1,0 +1,36 @@
+== libcamera_yuv_jni (14288 bytes)
+-- nm -D (defined) --
+JNI_OnLoad
+JNI_OnUnload
+Jni_I420ToNV21
+Jni_NV21Crop
+Jni_NV21Mirror
+Jni_NV21Rotate
+Jni_NV21Scale
+Jni_NV21ToRGBA
+Jni_NV21YScale
+Jni_RGBAToNv21
+__bss_end__
+__bss_start
+__bss_start__
+__end__
+_bss_end__
+_edata
+_end
+-- ELF LOAD alignment --
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+  LOAD           0x0000000000002d50 0x0000000000003d50 0x0000000000003d50
+-- strings (JNI/Java/filtered) --
+JNI_OnLoad
+JNI_OnUnload
+Jni_I420ToNV21
+Jni_NV21Crop
+Jni_NV21Mirror
+Jni_NV21Rotate
+Jni_NV21Scale
+Jni_NV21ToRGBA
+Jni_NV21YScale
+Jni_RGBAToNv21
+__register_atfork
+com/xiaomi/libyuv/YuvUtils
+libcamera_yuv_jni.so

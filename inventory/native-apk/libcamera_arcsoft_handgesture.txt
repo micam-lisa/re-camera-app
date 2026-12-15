@@ -1,0 +1,25 @@
+== libcamera_arcsoft_handgesture (10072 bytes)
+-- nm -D (defined) --
+Java_com_android_camera_handgesture_HandGesture_detectGesture
+Java_com_android_camera_handgesture_HandGesture_init
+Java_com_android_camera_handgesture_HandGesture_setLogLevel
+Java_com_android_camera_handgesture_HandGesture_unInit
+__bss_end__
+__bss_start
+__bss_start__
+__end__
+_bss_end__
+_edata
+_end
+m_hHandEngineSDK
+m_iCameraMode
+setOffScreen
+-- ELF LOAD alignment --
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+  LOAD           0x0000000000001d58 0x0000000000002d58 0x0000000000002d58
+-- strings (JNI/Java/filtered) --
+Java_com_android_camera_handgesture_HandGesture_detectGesture
+Java_com_android_camera_handgesture_HandGesture_init
+Java_com_android_camera_handgesture_HandGesture_setLogLevel
+Java_com_android_camera_handgesture_HandGesture_unInit
+__register_atfork

@@ -1,0 +1,3 @@
+
+native-libs/apk/libYuvWatermark.so:     file format elf64-little
+

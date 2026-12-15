@@ -1,0 +1,3 @@
+
+native-libs/apk/libdmabufheap.so:     file format elf64-little
+

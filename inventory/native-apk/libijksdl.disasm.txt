@@ -1,0 +1,3 @@
+
+native-libs/apk/libijksdl.so:     file format elf64-little
+

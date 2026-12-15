@@ -1,0 +1,3 @@
+
+native-libs/apk/libcamera_arcsoft_handgesture.so:     file format elf64-little
+

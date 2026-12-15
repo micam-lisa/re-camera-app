@@ -1,0 +1,3 @@
+
+native-libs/system/vendor.xiaomi.hardware.campostproc@1.0.so:     file format elf64-little
+

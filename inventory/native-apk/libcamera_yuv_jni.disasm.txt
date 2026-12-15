@@ -1,0 +1,3 @@
+
+native-libs/apk/libcamera_yuv_jni.so:     file format elf64-little
+

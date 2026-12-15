@@ -1,0 +1,44 @@
+== libbarhopper_v3 (4418592 bytes)
+-- nm -D (defined) --
+Java_com_google_android_libraries_barhopper_BarhopperV3_closeNative@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_createNative@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_createNativeWithClientOptions@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeBitmapNative@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeBufferNative@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeNative@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeStridedBufferNative@@VERS_1.0
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeStridedNative@@VERS_1.0
+__start_malloc_hook
+__stop_malloc_hook
+-- ELF LOAD alignment --
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+  LOAD           0x0000000000425000 0x0000000000425000 0x0000000000425000
+  LOAD           0x000000000042f6e0 0x00000000004306e0 0x00000000004306e0
+-- strings (JNI/Java/filtered) --
+//java/com/google/android/libraries/barhopper/jni:libbarhopper_v3.so
+Java_com_google_android_libraries_barhopper_BarhopperV3_closeNative
+Java_com_google_android_libraries_barhopper_BarhopperV3_createNative
+Java_com_google_android_libraries_barhopper_BarhopperV3_createNativeWithClientOptions
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeBitmapNative
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeBufferNative
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeNative
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeStridedBufferNative
+Java_com_google_android_libraries_barhopper_BarhopperV3_recognizeStridedNative
+NNAPI SL driver did not implement SL_ANeuralNetworksDiagnostic_registerCallbacks!
+Registered diagnostics callbacks in NNAPI SL driverSL_ANeuralNetworksDiagnostic_registerCallbacks.
+SL_ANeuralNetworksDiagnostic_registerCallbacks
+blaze-out/android-arm64-v8a-opt-ST-da03f19c9bfa/bin/java/com/google/android/libraries/barhopper/jni/libbarhopper_v3.so
+getRegister
+getSavedFloatRegister
+getSavedRegister
+libjnigraphics.so
+libunwind: malformed DW_CFA_def_cfa_register DWARF unwind, reg too big
+libunwind: malformed DW_CFA_register DWARF unwind, reg too big
+libunwind: malformed DW_CFA_register DWARF unwind, reg2 too big
+native
+setRegister
+unknown register
+unsupported arm64 register
+unsupported restore location for float register
+unsupported restore location for register
+util/registration/registerer.cc

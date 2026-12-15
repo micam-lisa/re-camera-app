@@ -1,0 +1,11 @@
+== libhandengine.arcsoft (2576808 bytes)
+-- nm -D (defined) --
+ARC_HE_GetVersion
+ARC_HE_Init
+ARC_HE_Process
+ARC_HE_SetLogLevel
+ARC_HE_Uninit
+-- ELF LOAD alignment --
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+  LOAD           0x000000000026f480 0x000000000027f480 0x000000000027f480
+-- strings (JNI/Java/filtered) --

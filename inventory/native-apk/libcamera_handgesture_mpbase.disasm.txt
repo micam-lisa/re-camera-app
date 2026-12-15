@@ -1,0 +1,3 @@
+
+native-libs/apk/libcamera_handgesture_mpbase.so:     file format elf64-little
+

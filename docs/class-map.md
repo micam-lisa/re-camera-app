@@ -2,8 +2,8 @@
 
 Decompiled locally with jadx 1.5.7 (8,796 Java files incl. bundled libs).
 Decompiled source is proprietary and **never committed**; this map and
-`inventory/class-map.txt` (2,356 `com.android.camera`/`com.xiaomi` class
-names) are factual inventories only. Regenerate locally:
+`inventory/class-map.txt` (2,539 `com.android.camera`/`com.xiaomi` class
+names; regenerated 2026-12-15 by micam-lisa/tools Actions pipeline) are factual inventories only. Regenerate locally:
 `scripts/fetch-baseline.sh && scripts/decompile.sh` (output gitignored).
 
 ## Largest packages (com.android.camera / com.xiaomi)
@@ -37,7 +37,7 @@ names) are factual inventories only. Regenerate locally:
 ## Native binaries
 
 24 APK-bundled arm64 libs + 4 system_ext libs (algoup/mianode/campostproc).
-Exports inventoried in `inventory/native-exports.txt`; clean-room port
+Exports inventoried in `inventory/native-exports.txt` + full per-lib inventories (nm/readelf/strings/objdump) under `inventory/native-apk/` and `inventory/native-system/` (tools Actions artifacts); clean-room port
 status per library lives in `micam-lisa/native-ports` (`NativeLibSpecs`).
 HAL-private libs (algoup, mianode, campostproc, video extras, saliency,
 MiEin) are documented BLOCKED there — never reclassified without evidence.

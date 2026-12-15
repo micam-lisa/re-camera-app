@@ -1,0 +1,3 @@
+
+native-libs/apk/libvideo_extra_color_converter.so:     file format elf64-little
+

@@ -1,0 +1,3 @@
+
+native-libs/system/libmicampostproc_client.so:     file format elf64-little
+

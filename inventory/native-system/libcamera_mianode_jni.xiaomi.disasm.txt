@@ -1,0 +1,3 @@
+
+native-libs/system/libcamera_mianode_jni.xiaomi.so:     file format elf64-little
+

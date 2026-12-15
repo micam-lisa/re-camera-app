@@ -1,0 +1,3 @@
+
+native-libs/apk/libmialgo_saliency_jni.so:     file format elf64-little
+

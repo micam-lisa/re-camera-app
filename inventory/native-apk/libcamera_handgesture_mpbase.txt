@@ -1,0 +1,27 @@
+== libcamera_handgesture_mpbase (5408 bytes)
+-- nm -D (defined) --
+GetMaxAllocMemSize
+MMemAlloc
+MMemAllocStatic
+MMemCmp
+MMemCpy
+MMemFree
+MMemFreeStatic
+MMemMgrCreate
+MMemMgrDestroy
+MMemMove
+MMemRealloc
+MMemReallocStatic
+MMemSet
+Mpbase_GetVersion
+__bss_end__
+__bss_start
+__bss_start__
+__end__
+_bss_end__
+_edata
+_end
+-- ELF LOAD alignment --
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+  LOAD           0x0000000000000e08 0x0000000000010e08 0x0000000000010e08
+-- strings (JNI/Java/filtered) --
