@@ -11,9 +11,27 @@ specifically for this device:
 | `Xiaomi_11_Lite_5g_NE.xml` / `mi-LMC-8.4-R14.xml` | Hasli LMC 8.4 | All three lenses + selfie exposed |
 | `amixgraphy__BSG_8.1_PV4.xml` | BSG 8.1 | lisa-specific |
 
+Also analysed (user-supplied): `amixgraphy • MGC 9.1 v15.xml` (AmiX MGC 9.1,
+1,038 keys, SHA-256 `f60633b3…eddd28`, dated 2025-11-11) — the amixgraphy
+config family also listed for Mi 11 Lite NE 5G on celsoazevedo. Key findings
+vs the BSG files:
+
+- AWB convergence: user-bg means agree closely (a 0.686 vs 0.678,
+  b 0.769 vs 0.759, d 0.447 vs 0.470; c differs more: 0.341 vs 0.389) —
+  two independent lisa tuners landing on near-identical AWB models.
+  `GcamTunedParams` now carries the two-config averages.
+- Fuller CamX session-ID table (main lens): 24/30fps + autofps +
+  timelapse = 61444; 60fps = 61448 (BSG GW3 says 32772 — mod-dependent
+  tables; both recorded); 120fps = 61448 (agrees); 240fps = 32888 (agrees);
+  **HDR10 = 61448** — HDR10 video on lisa is a vendor session mode
+  (matrix row 28 stays HAL-Private, now with GCam-side evidence).
+- `frame_count_* = -1` (auto) vs BSG's explicit 15/12; RAW available = 1
+  (agreeing with GW3 file); saturation fixed 1.0 (agreeing).
+
 Files analysed (not redistributed; hashes for verification):
 `BSG_fhd_v45.xml` SHA-256 `7d48a69c…82fe5`,
-`Lisa_GW3_BSG96V45.xml` SHA-256 `34c834a3…0dd051d`. The two BSG files differ
+`Lisa_GW3_BSG96V45.xml` SHA-256 `34c834a3…0dd051d`,
+`amixgraphy • MGC 9.1 v15.xml` SHA-256 `f60633b3…eddd28`. The two BSG files differ
 in exactly 5 of 1,296 keys (below). Source directory:
 celsoazevedo.com → BSG 9.6 configs (lisa = Xiaomi 11 Lite 5G NE).
 
